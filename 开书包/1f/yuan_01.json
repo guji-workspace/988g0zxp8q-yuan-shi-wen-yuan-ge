@@ -1,0 +1,124 @@
+{
+ "vol": "01",
+ "pages": 244,
+ "cells": 37282,
+ "admit": 36943,
+ "rate": 99.09,
+ "body_pages": 240,
+ "body_cells": 37282,
+ "body_admit": 36943,
+ "body_rate": 99.09,
+ "pending": 339,
+ "pending_body": 339,
+ "pending_top": [
+  [
+   "库 unsure",
+   153
+  ],
+  [
+   "group_flow_disagree",
+   72
+  ],
+  [
+   "occluded",
+   54
+  ],
+  [
+   "group_flow_abstain",
+   34
+  ],
+  [
+   "库里没有这个字",
+   21
+  ],
+  [
+   "护栏:never_match",
+   3
+  ],
+  [
+   "护栏:conflict",
+   2
+  ]
+ ],
+ "pending_body_top": [
+  [
+   "库 unsure",
+   153
+  ],
+  [
+   "group_flow_disagree",
+   72
+  ],
+  [
+   "occluded",
+   54
+  ],
+  [
+   "group_flow_abstain",
+   34
+  ],
+  [
+   "库里没有这个字",
+   21
+  ],
+  [
+   "护栏:never_match",
+   3
+  ],
+  [
+   "护栏:conflict",
+   2
+  ]
+ ],
+ "anchor": {
+  "(True, 'pin')": 238,
+  "(False, 'ngram')": 6
+ },
+ "not_anchored_body": [
+  [
+   1,
+   "候选太少（0），锚不住"
+  ],
+  [
+   103,
+   "候选太少（0），锚不住"
+  ],
+  [
+   130,
+   "候选太少（0），锚不住"
+  ],
+  [
+   131,
+   "候选太少（4），锚不住"
+  ],
+  [
+   187,
+   "候选太少（4），锚不住"
+  ],
+  [
+   190,
+   "候选太少（0），锚不住"
+  ]
+ ],
+ "low_body_pages": [
+  [
+   14,
+   75,
+   145
+  ],
+  [
+   191,
+   120,
+   151
+  ]
+ ],
+ "page_gate": {
+  "True": 242,
+  "False": 2
+ },
+ "page_gate_reject": [
+  1,
+  190
+ ],
+ "special_pages": {}
+}
